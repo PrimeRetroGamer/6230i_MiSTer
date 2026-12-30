@@ -1,0 +1,44 @@
+# Everything kept on this PC only: notes, tests, firmware (never committed)
+/local/
+/.claude/
+
+# Nokia firmware and anything made from it: never commit
+*.fpsx
+*.img
+*.rom
+*.bin
+*.raw
+rm72_*
+*.jar
+*.jad
+*.cert
+*.key
+
+# Quartus build output
+/fpga/db/
+/fpga/incremental_db/
+/fpga/output_files/
+/fpga/build_id.v
+/fpga/c5_pin_model_dump.txt
+/fpga/jtag.cdf
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.pin
+*.qarlog
+
+# Build output and bytecode
+__pycache__/
+*.pyc
+*.o
+*.elf
+/hps/**/build/
+
+# Release archives: published on GitHub, not committed
+/releases/*.zip
+/releases/*.tar
+!/releases/games/6230i/bin/n6230imon.bin
